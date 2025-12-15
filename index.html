@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f4f4f4;
+        }
+
+        header {
+            background: #222;
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        header img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            border: 4px solid white;
+        }
+
+        section {
+            max-width: 900px;
+            margin: auto;
+            padding: 40px 20px;
+            background: white;
+            margin-top: 20px;
+            border-radius: 8px;
+        }
+
+        h2 {
+            color: #00adb5;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        ul li {
+            background: #eee;
+            display: inline-block;
+            padding: 10px 15px;
+            margin: 5px;
+            border-radius: 5px;
+        }
+
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .project {
+            background: #f9f9f9;
+            padding: 15px;
+            border-radius: 6px;
+            text-align: center;
+        }
+
+        .project img {
+            width: 100%;
+            border-radius: 6px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #222;
+            color: white;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpX_BZoIhTfK3nl8EcpmqfMQd9LdyC9qpszA&s" alt="Profile Image">
+        <h1>Shweta Israji</h1>
+        <p>Web Developer | Student</p>
+    </header>
+
+    <!-- About -->
+    <section>
+        <h2>About Me</h2>
+        <p>
+             My self Shweta Israji .I am an FY B.tech engineering student  I am a beginner web developer learning HTML, CSS, and JavaScript.
+            This is my personal portfolio website.
+        </p>
+    </section>
+
+    <!-- Skills -->
+    <section>
+        <h2>Skills</h2>
+        <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>Python</li>
+        </ul>
+    </section>
+
+    <!-- Projects -->
+    <section>
+        <h2>Projects</h2>
+        <div class="projects">
+            <div class="project">
+                <img src="https://static1.squarespace.com/static/5b9bc92ff793928c2b049c64/t/6234c8b93970ac292b54c1a7/1757599790222/" alt="Project 1">
+                <h3>Portfolio Website</h3>
+                <p>Personal portfolio using HTML & CSS.</p>
+            </div>
+
+            <div class="project">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT44rpOpySPKMQ8AvVixNdtmzaOb6rTdoY_Kg&s" alt="Project 2">
+                <h3>Todo App</h3>
+                <p>Simple task app using JavaScript.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section>
+        <h2>Contact</h2>
+        <p>Email: shwetaisraji1326@email.com</p>
+        <p>GitHub: github.com/yourusername</p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p><i><b>Shweta H.Israji</b><i> </p>
+    </footer>
+
+</body>
+</html>
